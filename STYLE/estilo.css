@@ -1,0 +1,529 @@
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    padding: 0px;
+    margin: 0;
+    min-height: 100vh;
+    background: linear-gradient(180deg,
+    
+        rgba(255, 255, 255, 0.822),
+        rgba(160, 160, 160, 0.81));
+    font-family: 'roboto', sans-serif;
+        
+}
+
+button {
+    font-size: 0.40cm;
+    background-color: rgb(130, 65, 127);
+    padding: 14px 35px;
+    border: 0;
+    box-shadow: 0 0 15px rgb(0, 0, 0);
+    border-radius: 25px;
+    color: aliceblue;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+#btn-nosotros {
+    font-family: 'roboto', sans-serif;
+    font-size: 15px;
+    padding: 14px 35px;
+    margin-top: 20px;
+}
+
+.open {
+    display: none;
+}
+
+button#boton-clima {
+   background-image: url('../img/sol.jpg');
+    background-size: cover;      
+    background-position: center; 
+    background-repeat: no-repeat;
+    width: 40px;  
+    height: 40px;
+    padding: 0;       
+    border: none;
+    outline: none;
+    font-size: 0;     
+    line-height: 0;
+    border-radius: 50%;
+    cursor: pointer;
+    top: 25%;
+    right: 8px;
+}
+
+button .open {
+    background-size: cover; 
+}
+
+button:hover {
+    background-color: rgb(11, 13, 86);
+}
+
+.container {
+    max-width: 1400px;
+    margin: auto;
+}
+
+header {
+    background-color: rgb(255, 255, 255);
+    position: fixed;
+    width: 100%;
+    z-index: 1000; 
+    top: 0;
+}
+
+header img {
+    height: 40px;
+    width: 120px;
+    margin: 20px;
+    padding: auto;
+    
+}
+
+header .container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+header nav {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    padding-bottom: 25px;
+}
+
+
+header a{
+    padding: 5px 12px;
+    text-decoration: none;
+    font-weight: bold;
+    color: black;
+
+}
+
+header a:hover {
+    color: rgba(57, 43, 181, 0.673);
+}
+
+body.modo-noche {
+    background: #121212; 
+    color: #ffffff;      
+}
+
+body.modo-noche header {
+    background-color: #1a1a1a;
+}
+
+body.modo-noche header a {
+    color: white;
+}
+
+body.modo-noche #nosotros .container {
+    background-color: #1e1e1e;
+}
+
+body.modo-noche #nosotros h2 {
+    color: #bb86fc; 
+}
+
+#hero {
+    background-image: linear-gradient(
+        0deg,
+        rgba(0, 0, 0, 0.751),
+        rgba(0, 0, 0, 0.664)
+    ), url("../img/nav.jpg");
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    flex-direction: column;
+    height: 90vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+#hero h1 {
+    color: aliceblue;
+
+}
+
+#hero h2 {
+    color: aliceblue;
+
+}
+
+#hero img {
+    height: 100px;
+}
+
+#nosotros h2 {
+    color: rgba(57, 15, 97, 0.593);
+}
+
+#nosotros .container {
+    text-align: center;
+    padding: 180px 12px;
+
+}
+
+#servicios {
+    background-color: rgb(30, 30, 30);
+    color:aliceblue;
+    text-align: center;
+    width: 100%;
+    overflow: hidden;
+}
+
+#servicios button {
+    margin-top: 10px;
+    position: relative;
+}
+
+#servicios .error-msg {
+    display: block !important; 
+    color: red !important;
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+#servicios .container {
+    padding: 100px 0px;
+
+}
+
+#servicios h2 {
+    margin-top: 0px;
+    font-size: 35px;
+}
+
+#servicios h3 {
+    margin-top: 0;
+    font-size: 30px;
+}
+
+#servicios p {
+    display: none;   
+}
+
+#servicios .cartas {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap; 
+    gap: 20px;
+ }
+
+#servicios .servi {
+flex: 1 1 300px;
+max-width: 400px;
+background-position: center;
+background-size: cover;
+padding: 50px;
+margin: 20px;
+border-radius: 15px;
+box-shadow: 2px 2px 10px black;
+}
+
+.servi:first-child {
+background-image: linear-gradient(
+        0deg,
+        rgba(0, 0, 0, 0.751),
+        rgba(0, 0, 0, 0.664)
+    ), url(../img/1.jpg);
+}
+
+.servi:nth-child(2) {
+background-image: linear-gradient(
+        0deg,
+        rgba(0, 0, 0, 0.751),
+        rgba(0, 0, 0, 0.664)
+    ), url(../img/2.jpg);
+}
+
+.servi:nth-child(3) {
+    background-image: linear-gradient(
+        0deg,
+        rgba(0, 0, 0, 0.751),
+        rgba(0, 0, 0, 0.664)
+    ), url(../img/3.jpg);
+}
+
+.servi:nth-child(4) {
+    background-image: linear-gradient(
+        0deg,
+        rgba(0, 0, 0, 0.751),
+        rgba(0, 0, 0, 0.664)
+    ), url(../img/4.jpg);
+}
+
+#formulario {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    flex-direction: column;
+    margin-top: 100px;
+    height: 90vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+#formulario h2 {
+    font-family: 'roboto', sans-serif;
+    font-size: 45px;
+    color: #44138186;
+}
+
+form {
+    border-radius: 15px;
+    background-image: url(../img/fondo\ \(login\).jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 50px;
+    width: 400px;
+    height: 570px;
+    text-align: center;
+    box-shadow: 0 0 15px rgb(0, 0, 0.2);
+}
+
+
+.input-container {
+    position: relative;
+}
+
+.input-container > i { 
+    position: absolute;
+    top: 34%;
+    right: 8px;
+    transform: translateY(-51%);
+    padding: 10px;
+    border-radius: 50%;
+    background-color: rgb(130, 65, 127);
+    color: rgb(255, 255, 255);
+    font-size: 16px;
+    
+}
+
+.input-container > input {
+    padding: 15px 15px 15px;
+    width: 100%;
+    margin-bottom: 25px;
+    border-radius: 35px;
+    background-color: transparent;
+    border: 2px solid #000000;
+    font-size: 15px;
+    outline: none;
+    color: rgb(0, 0, 0);
+}
+
+.input-container > textarea {
+    padding: 15px 15px;
+    width: 100%;
+    height: 100px; 
+    margin-bottom: 25px;
+    border-radius: 20px; 
+    background-color: transparent;
+    border: 2px solid #000000;
+    font-size: 15px;
+    outline: none;
+    color: rgb(0, 0, 0);
+    font-family: 'roboto', sans-serif; 
+    resize: none; 
+}
+
+.input-container > textarea + i {
+    top: 25px; 
+}
+
+::placeholder {
+    color: #6e6e6e;
+    font-size: 15px;
+}
+
+.services {
+  padding: 15px 15px 15px;
+    width: 100%;
+    margin-bottom: 25px;
+    border-radius: 35px;
+    background-color: transparent;
+    border: 2px solid #000000;
+    font-size: 15px;
+    outline: none;
+    color: rgb(0, 0, 0);
+}
+
+footer {
+    background-color: #1a1a1a; 
+    color: #ffffff;
+    padding: 60px 0 30px 0;
+    margin-top: 100px;
+}
+
+footer .container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+footer p {
+    text-align: center;
+    margin: 0;
+    line-height: 1.6; 
+    font-size: 14px;
+    color: #cccccc; 
+}
+
+footer a {
+    color: rgb(130, 65, 127); 
+    text-decoration: none;
+    text-align: center;
+    transition: 0.3s;
+}
+
+
+@media (min-width: 720px) {
+
+header {
+position: fixed;
+width: 100%;
+    }
+header .container {
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+header nav {
+    flex-direction: row;
+    padding-bottom: 0;
+    padding-right: 20px;
+}
+
+#hero {
+        margin-top: 80px; 
+    }
+
+#hero h1 {
+    font-size: 4em;
+}
+
+#hero h2 {
+    font-size: 2em;
+}
+
+#nosotros .container {
+display: flex;
+justify-content: center;
+}
+
+#nosotros .texto {
+    width: 50%;
+    max-width: 700px;
+    text-align: initial;
+    padding: 0px 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#nosotros .img-container {
+    background-image: linear-gradient(
+        0deg,
+        rgba(0, 0, 0, 0.077),
+        rgba(0, 0, 0, 0.664)
+    ), url("../img/nosotros.png");
+    padding-left: 50px;
+    background-size: cover;
+    background-position: center;
+    height: 350px;
+    width: 600px;
+}
+
+#servicios .cartas {
+    display: flex;
+    justify-content: center;
+}
+
+#servicios p {
+    display: block;
+    margin-bottom: 30px;
+}
+
+#servicios h2{
+    font-size: 3em;
+}
+
+#servicios h3{
+    margin-top: 0;
+}
+
+#servicios .servi {
+padding: 15 px;
+box-shadow: 2px 2px 10px black;
+}
+
+}
+
+@media screen and (max-width: 720px) {
+    .open {
+        display: block;
+        position: absolute;
+        top: 20px;
+        right: 20px;
+        z-index: 1100; 
+        background: none;
+        box-shadow: none;
+        font-size: 25px;
+        color: #333;
+    }
+
+    .open:hover {
+        background: transparent;
+        color: rgb(130, 65, 127);
+    }
+
+    .nav-menu {
+        display: none; 
+        flex-direction: column;
+        align-items: center;
+        gap: 1.5rem;
+        position: fixed;
+        top: 0;
+        right: 0;
+        width: 70%; 
+        height: 100vh;
+        background-color: #1a1a1a; 
+        padding: 80px 2rem;
+        z-index: 1050;
+        transition: 0.3s;
+    }
+
+    .nav-menu.visible {
+        display: flex;
+    }
+
+    .nav-menu a {
+        color: #ffffff;
+        font-size: 1.2rem;
+    }
+
+    header .container {
+        opacity: 1;
+        visibility: visible;
+        flex-direction: row;
+        justify-content: space-between;
+        padding: 10px 20px;
+    }
+
+}

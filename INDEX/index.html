@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Coningenio</title>
+  <!-- biblioteca de icons font awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="Stylesheet" href="../STYLE/estilo.css" />
+</head>
+
+<body>
+  <header>
+    <div class="container">
+      <!-- logo de la empresa -->
+      <img src="../img/logo.png" alt="Logo" />
+      <!-- Btn menu hamburguesa (para tlf) -->
+      <button class="open" id="abrir"><i class="fa-solid fa-bars"></i></button>
+      <nav class="nav-menu" id="nav"> 
+        <a href="#hero">Home</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#servicios">Nuestros Servicios</a>
+        <a href="#formulario">Contáctenos</a>
+  
+        <!-- btn cambio de modos -->
+        <button id="boton-clima"></button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Seccion principal -->
+  <section id="hero">
+    <h1>¿Estás listo para trabajar ConIngenio? <br /></h1>
+    <h2>Determina lo que quieres lograr con tus productos digitales</h2>
+    <img src="../img/emoji.png" alt="Home" />
+  </section>
+
+  <!-- seccion de QUIENES SOMOS -->
+  <section id="nosotros">
+    <div class="container">
+      <div class="img-container"></div>
+      <div class="texto">
+        <h2>Sobre Nosotros</h2>
+        <p>
+          ConIngenio se adapta a la perfección a tu infraestructura tecnológica
+          actual. Su flexibilidad te permite conectar sin complicaciones una
+          amplia gama de herramientas y servicios, creando soluciones
+          personalizadas que se ajustan a tus necesidades específicas. Combina a
+          la perfección las integraciones que requieres para optimizar tus
+          procesos y potenciar tu productividad.
+        </p>
+        <!-- btn despliga informacion del json -->
+        <button id="btn-nosotros">Cargar datos</button>
+        <div id="lista_datos">
+          <p>aun no carga nada...</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Seccion de los servicios -->
+  <section id="servicios">
+    <div class="container">
+      <h2>Servicios</h2>
+      <div class="cartas">
+        <div class="servi">
+          <h3>Consultoría Digital</h3>
+          <p>
+            Transformamos tu negocio con estrategias tecnológicas que impulsan
+            la innovación, la eficiencia y el crecimiento.
+          </p>
+        </div>
+
+        <div class="servi">
+          <h3>Soluciones Multiexperiencia</h3>
+          <p>
+            Somos expertos en convertir ideas en soluciones tecnológicas de
+            alto impacto.
+          </p>
+        </div>
+
+        <div class="servi">
+          <h3>Evolución de Ecosistemas</h3>
+          <p>
+            Transformamos la manera en que las empresas operan mediante
+            soluciones de Inteligencia Artificial personalizadas y avanzadas.
+          </p>
+        </div>
+
+        <div class="servi">
+          <h3>Gestión de Proyectos TI</h3>
+          <p>
+            Aseguramos el éxito de tus proyectos tecnológicos mediante una
+            gestión integral, eficiente y estratégica.
+          </p>
+        </div>
+      </div>
+      
+      <!-- btn despliega informacion del json -->
+          <button id="btn-servicio"> Cargar Datos </button>
+          <div id="lista_datos_serv">
+          <p>aun no carga nada...</p>
+        </div>
+    </div>
+  </section>
+
+  <!-- Seccion de formulario -->
+  <section id="formulario">
+
+    <h2>Formulario</h2>
+    <form>
+
+      <!-- Un div por cada caracter a ingresar -->
+      <div class="input-container">
+        <input type="text" name="name" placeholder="Nombre" />
+        <!-- NAME DEL ICONO -->
+        <i class="fa-solid fa-user"></i>
+      </div>
+
+      <div class="input-container">
+        <input type="text" name="last_name" placeholder="Apellido" />
+        <!-- NAME DEL ICONO -->
+        <i class="fa-solid fa-user"></i>
+      </div>
+
+      <div class="input-container">
+        <input type="email" name="email" placeholder="Correo" required />
+        <!-- NAME DEL ICONO -->
+        <i class="fa-solid fa-at"></i>
+      </div>
+
+      <!-- categoria de servicio -->
+      <select class="services">
+        <option value="">¿Qué servicio quieres consultar?</option>
+        <option value="consulta">Consultoría Digital</option>
+        <option value="Digital">Soluciones Multiexperiencia</option>
+        <option value="IA">Evolución de Ecosistemas</option>
+        <option value="Gestion">Soluciones Low-Code</option>
+      </select>
+
+      <div class="input-container">
+        <textarea type="text" name="msm" placeholder="Mensaje"></textarea>
+        <!-- NAME DEL ICONO -->
+        <i class="fa-solid fa-envelope"></i>
+      </div>
+
+      <!-- btn para envio de datos a consola -->
+      <button>Enviar</button>
+    </form>
+  </section>
+
+  <!-- pie de pagina con datos de la empresa -->
+  <footer>
+    <br class="container">
+    <br>
+    <p>
+    Dirección fisica: Av. Providencia 1234, Oficina 601 Providencia,
+    Santiago Chile
+
+    <br>
+
+    Contacto telefónico: +56 2 1234 5678
+
+    </br>
+
+    Correo electrónico: info@coningenio.cl
+    </p>
+
+    <br>
+
+   <hr>
+    <p>
+      2014 - 2026 &copy; Desarrollado por
+      <a href="index.html">ConIngenio.cl</a>
+    </p>
+
+    </div>
+  </footer>
+  <script src="../JAVASCRIPT/hamburguesa.js"></script>
+  <script src="../JAVASCRIPT/archivos.js"></script>
+  <script src="../JAVASCRIPT/script.js"></script>
+  <script src="../JAVASCRIPT/modo.js"></script>
+</body>
+
+</html>
